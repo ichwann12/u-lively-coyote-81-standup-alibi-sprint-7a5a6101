@@ -22,6 +22,23 @@ an ice maker dispensing cubes in Morse code. It opens with the explicit
 the payoff ("whether it was a cry for help") lands inside the same breath,
 and the detail is concrete enough to picture.
 
+## Mock-judge (local, house brief, both orders, vs 6 strongest visible board lines)
+
+Stand-in judge: deepseek-v4.1-flash-free via 100milionseek (house uses
+z-ai/glm-5.3-flash), house scoring (0.5 + margin/10 per call, game = mean
+of both orders). Blind rounds hide live scores, so this is indicative only.
+
+| candidate | wins | mean game score |
+| --- | --- | --- |
+| **A ice-maker Morse (shipped)** | **6/6** | **0.742** |
+| B drone + live chicken | 5/6 | 0.642 |
+| C elevator software update | 3/6 | 0.500 |
+| D plumber "Well, that's interesting" | 0/6 | 0.367 |
+| E toaster fire alarm | 1/6 | 0.350 |
+
+Tighter variant A2 ("...and I stayed to decode...") lost head-to-head to A
+0.45, so A was kept. Full per-game numbers in the build report.
+
 ## How it runs
 
 `main.ts` (Node 22, stdlib only) writes the line to
